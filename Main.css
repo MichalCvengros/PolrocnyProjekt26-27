@@ -1,0 +1,27 @@
+.hlavicka{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    z-index: 10;
+    top: 0;
+    background-color: #262626;
+}
+.cubecraft{
+    color:#2B9E94;
+}
+.grassBlock{
+    width: 100px;
+    height: 100px;
+}
+.middleTextHead a{
+    color: white;
+    text-decoration: none;
+}
+.btn{
+    color: white;
+    background-color: #2B9E94;
+}
+.middleTextHead a:visited{
+    color: white;
+}
