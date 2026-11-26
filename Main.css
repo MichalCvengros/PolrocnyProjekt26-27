@@ -1,3 +1,9 @@
+.press-start-2p-regular {
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
 .hlavicka{
     display: flex;
     justify-content: space-between;
@@ -9,6 +15,8 @@
 }
 .cubecraft{
     color:#2B9E94;
+    font-family: 'Press Start 2P';
+    
 }
 .grassBlock{
     width: 100px;
@@ -17,11 +25,31 @@
 .middleTextHead a{
     color: white;
     text-decoration: none;
+    margin: 0 25px;
+    font-size: 20px;
+}
+.middleTextHead a:hover{
+    color:#4AEDD9;
+    transform: translateY(-3px);
 }
 .btn{
-    color: white;
     background-color: #2B9E94;
-}
-.middleTextHead a:visited{
+    margin: 0 30px;
+    padding: 12px 24px;
+    font-family: 'Press Start 2P';
     color: white;
+}
+.btn:hover{
+    background-color: #4AEDD9;
+    color: #121212;
+    transform: translateY(-2px);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+body{
+    background-color: #121212;
+    margin: 0;
 }

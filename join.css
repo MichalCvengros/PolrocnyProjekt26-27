@@ -1,0 +1,68 @@
+.press-start-2p-regular {
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+  
+.obsahFormulara{
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: white;
+}
+.hlavnyNadpis{
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 10px;   
+    font-family: 'Press Start 2P';
+}
+.podnadpis{
+    text-align: center;
+    color: #cccccc;
+    margin-bottom: 30px;
+    font-family: 'Press Start 2P';
+}
+.formularGrid{
+    background-color: #262626;
+    border: 1px solid #5c4b32;
+    padding: 35px;
+}
+.pixelLabel{
+    display: block;
+    font-family: 'Press Start 2P';
+    font-size: 11px;
+    color: #4AEDD9;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.dvaStvorce{
+    display: flex;
+    gap: 20px;
+}
+.dvaStvorce div{
+    flex: 1; /*rovnako siroke*/
+}
+.formularGrid input[type="text"],
+.formularGrid select,
+.formularGrid textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: black;
+    border: 1px solid #444444;
+    color: white;
+    font-family: Cambria;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.odoslatBtn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    background-color: #4AEDD9;
+    color: black;
+    font-size: 15px;
+    border: none;
+}
+.odoslatBtn:hover {
+    background-color: #3bc7b6;
+}

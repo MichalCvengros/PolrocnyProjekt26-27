@@ -4,9 +4,73 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="join.css">
+    <link rel="stylesheet" href="Join.css">
+    <link rel="stylesheet" href="Main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>              <!--font štýl-->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
 </head>
 <body>
-    
+    <div class="hlavicka">
+        <div class="logo">
+            <img class="grassBlock" src="obrazky/grassBlock.jpg">
+            <div>
+                <h3 class="cubecraft" >CUBECRAFT</h3>
+            </div>
+        </div>
+
+        <div class="middleTextHead">
+        <nav>
+            <a href="Main.html">Domov</a>
+            <a href="Mob.html">Mobovia</a>
+            <a href="Potion.html">Lektvary</a>
+            <a href="Tips.html">Tipy</a>
+            <a href="Join.html">Prihláška</a>
+        </nav>
+        </div>
+        <a href="Join.html"><button class="btn">PRIPOJ SA!</button></a>
+    </div>
+
+
+    <main class="obsahFormulara">
+        <h1 class="hlavnyNadpis" >Spätná väzba</h1>
+        <p class="podnadpis">Daj nám vedieť, ako sa ti stránka páčila a čo máme pridať nabudúce!</p>
+        <div class="formularGrid">
+            <form action="#">
+                <label class="pixelLable">TVOJE MENO ALEBO NICK</label>
+                <input type="text" class="formularName" placeholder="napr. Ondrik_Builder">
+
+                <div class="dvaStvorce">
+                    <div>
+                        <label class="pixelLable">AKO SA TI STRÁNKA PÁČILA?</label>
+                        <select class="vstupne-pole">
+                            <option value="5">⭐⭐⭐⭐⭐ (Úžasná)</option>
+                            <option value="4">⭐⭐⭐⭐ (Pekná)</option>
+                            <option value="3">⭐⭐⭐ (Dobrá)</option>
+                            <option value="2">⭐⭐ (Zlá)</option>
+                            <option value="1">⭐ (Dosť zlá)</option>
+                    </select>
+                    </div>
+                    
+                    <div>
+                        <label class="pixelLable">NÁVRH NA DALŠIU STRÁNKU?</label>
+                        <select class="vstupne-pole">
+                            <option value="biomy">Biomy a dimenzie</option>
+                            <option value="redstone">Redstone návody</option>
+                            <option value="enchanty">Enchantovanie a vybavenie</option>
+                            <option value="vlastné">Vlastné napíš nižšie</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label class="pixel-label">ĽUBOVOLNÝ NÁVRH NA DALŠIU STRÁNKU</label>
+                <textarea class="vstupne-pole" rows="4" placeholder="Napíš, o čom by si chcel stránku"></textarea>
+
+                <button type="reset" class="odoslatBtn">ODOSLAŤ SPÄTNÚ VÄZBU</button>
+            </form>
+        </div>
+    </main>
 </body>
 </html>
